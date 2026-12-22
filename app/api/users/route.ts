@@ -32,7 +32,9 @@ export async function POST(request: NextRequest) {
       email,
       name,
       hashedPassword
-    }
+    },
+    // o hash da senha nunca sai do servidor
+    select: { id: true, name: true, email: true }
   })
 
   return NextResponse.json(user)

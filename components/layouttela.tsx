@@ -113,7 +113,7 @@ export default function TelaHomeLayoutAutenticacao(
       </section>
       <footer className=" py-5 space-y-3 w-full bg-zinc-800">
         <div className="container mt-2 flex justify-center items-center gap-3">
-          <Link href="https://www.linkedin.com/in/gabriel-de-paula-274a0421b/" className="text-muted-foreground  hover:text-slate-50 transition-colors">
+          <Link href="https://www.linkedin.com/in/gabriel-vieiralves" className="text-muted-foreground  hover:text-slate-50 transition-colors">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -163,7 +163,7 @@ export default function TelaHomeLayoutAutenticacao(
           </Link>
         </div>
         <div className="container max-w-6xl text-center text-sm text-slate-300 text-muted-foreground">
-          by <span className="font-bold">Gabriel De Paula</span>, created in 2024 &copy;
+          by <span className="font-bold">Gabriel Vieiralves</span>, created in 2024 &copy;
         </div>
       </footer>
     </>

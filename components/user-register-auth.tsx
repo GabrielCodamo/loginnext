@@ -49,8 +49,6 @@ export function UserRegisterForm() {
 
      const response = await request.json()
 
-    console.log("Indo Do front para a API users", response)
-
     if (!request.ok) {
       toast.error('', {
         description:
