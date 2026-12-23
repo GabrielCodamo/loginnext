@@ -26,7 +26,7 @@ export const authOptions: NextAuthOptions = {
       },
       async authorize(credentials, req): Promise<any> {
 
-        if (!credentials?.email || !credentials?.password) throw new Error("Dados de Login necessarios")
+        if (!credentials?.email || !credentials?.password) throw new Error("Preencha o e-mail e a senha")
 
         const user = await prisma.user.findUnique({
           where: {
@@ -35,7 +35,7 @@ export const authOptions: NextAuthOptions = {
         })
 
         if (!user || !user.hashedPassword) {
-          throw new Error("Usuários não registrado através de credenciais")
+          throw new Error("Usuário não cadastrado com e-mail e senha")
         }
 
         const matchPassword = await bcrypt.compare(credentials.password, user.hashedPassword)

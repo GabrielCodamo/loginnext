@@ -58,7 +58,7 @@ export function UserRegisterForm() {
       })
      
     } else {
-      toast.success("Cadastrado realizado com sucesso");
+      toast.success("Cadastro realizado com sucesso");
       setData({
         name: "",
         email: "",
